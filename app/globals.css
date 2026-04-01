@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+:root {
+  --primary: #1e40af;
+  --bg: #f9fafb;
+  --text: #1f2937;
+}
+
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: var(--bg);
+  color: var(--text);
+}
+
+/* HERO */
+.hero {
+  text-align: center;
+  padding: 2rem;
+}
+
+.hero img {
+  width: 150px;
+  border-radius: 50%;
+}
+
+/* BUTTON */
+.btn {
+  background: var(--primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 1rem;
+}
+
+/* PROJECTS */
+.project img {
+  width: 100%;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+footer {
+  background: #1f2937;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+}
